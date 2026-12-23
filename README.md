@@ -2,9 +2,9 @@
 
 ![Illustrated seven-step Broken Guardrail cyber detective investigation](assets/broken-guardrail-comic.svg)
 
-**Hard cyber range challenge · 37/37 flags solved · 3,200/3,200 points · 7/7 stages · completed on time**
+**Completed December 23, 2026** · Hard cyber range · **37/37 flags** · **3,200/3,200 points** · 7/7 stages · completed on time
 
-**Investigator:** Danielle Respes | **Lab environment:** Fexler Logistics (`fexler.local`) | **Event window:** October 10–12, 2026 UTC
+**Investigator:** Danielle Respes | **Completion date:** December 23, 2026 | **Lab environment:** Fexler Logistics (`fexler.local`) | **Event window:** October 10–12, 2026 UTC
 
 > **How I worked:** I am an IT support professional developing my threat-hunting and digital-forensics skills. I used AI as a learning assistant to explain concepts, help develop and troubleshoot KQL queries, and organize the report. I checked findings against the lab logs and clearly identify evidence gaps. This was a simulated investigation, not an unaided professional forensic engagement.
 
