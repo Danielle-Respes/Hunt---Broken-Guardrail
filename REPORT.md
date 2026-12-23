@@ -1,6 +1,6 @@
 # Broken Guardrail — Evidence Summary
 
-**Investigator:** Danielle Respes · **Setting:** Fexler Logistics cyber range · **Investigation window:** 10 Oct 2026 16:00 – 12 Oct 2026 23:59 UTC · **Workspace:** `LAW-HuntPractice`
+**Completed:** December 23, 2026 · **Investigator:** Danielle Respes · **Setting:** Fexler Logistics cyber range · **Investigation window:** 10 Oct 2026 16:00 – 12 Oct 2026 23:59 UTC · **Workspace:** `LAW-HuntPractice`
 
 > **Learning disclosure:** This was an AI-assisted training investigation. I used AI to learn cybersecurity concepts, help build and troubleshoot KQL, and organize the findings. I reviewed results against available lab telemetry and documented both confirmed observations and evidence gaps. This is a simulated range case—not a production incident or unaided professional forensic examination.
 
@@ -63,6 +63,6 @@ FexlerSecurityEvent_CL
 
 Microsoft Sentinel · KQL · Azure Activity · Sysmon · Windows Security event correlation · LLM/MCP log review · MITRE ATT&CK mapping · forensics-oriented timeline building · documenting uncertainty.
 
-**Result:** Hard hunt · **37/37 flags** · **3,200/3,200 points** · **7/7 kill-chain sections cleared** · completed on time.
+**Result:** Completed December 23, 2026 · Hard hunt · **37/37 flags** · **3,200/3,200 points** · **7/7 kill-chain sections cleared** · completed on time.
 
 **Source:** My four-page *Broken Guardrail — Concise Threat Hunt Report* (supplied separately) and range results. This Markdown version is a portfolio-friendly overview; the underlying PDF includes additional timestamps, source-export references, and more detailed KQL.
